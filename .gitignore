@@ -1,0 +1,11 @@
+videos
+output
+sam2
+*.pt
+*.cache
+*.log
+*cache*
+automatic_mask_generator_example.ipynb
+renamer.py
+*/__pycache__/
+*.pyc
