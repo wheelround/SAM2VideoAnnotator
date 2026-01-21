@@ -9,3 +9,11 @@ automatic_mask_generator_example.ipynb
 renamer.py
 */__pycache__/
 *.pyc
+*.avi
+*.mp4
+*.mov
+*.mkv
+*.flv
+*.wmv
+*.webm
+*.gif

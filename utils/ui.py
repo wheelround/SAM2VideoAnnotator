@@ -16,6 +16,8 @@ WINDOW_NAME = "SAM2 Video Annotator"
 WINDOW_WIDTH = 1920
 WINDOW_HEIGHT = 1080
 
+FPS = 5
+
 POINT_SIZE = 5
 POINT_DELETE_RADIUS = 3
 
@@ -147,7 +149,7 @@ class UI:
         self.annotator.video_path = self.video_path
         self.annotator.output_path = os.path.join(OUTPUT_DIR, self.video_dir, self.video_name)
         print(f"[INFO] Loading video: {self.video_name}")
-        _extract_frames(self.video_path, fps=5, output_dir=self.annotator.output_path)
+        _extract_frames(self.video_path, fps=FPS, output_dir=self.annotator.output_path)
 
         self.frames = _load_frames(self.annotator.output_path)
         self.frame_idx = 0
@@ -497,15 +499,15 @@ class UI:
 
             elif key == ord('p'):
                 self._propagate()
-                self._save_annotated_video(fps=5)
+                self._save_annotated_video(fps=FPS)
 
             elif key == ord('s'):
                 if self.annotator.output_path is not None:
                     self.annotator.save_coco(os.path.join(self.annotator.output_path, "annotations.json"))
-                    self._save_annotated_video(fps=5)
+                    self._save_annotated_video(fps=FPS)
 
             elif key == ord('v'):
-                self._save_annotated_video(fps=5)
+                self._save_annotated_video(fps=FPS)
 
             elif key == ord('m'):
                 parent_path = os.path.dirname(self.video_path).split("/")[:-1]
