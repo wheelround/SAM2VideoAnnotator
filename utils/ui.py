@@ -37,7 +37,8 @@ PPE_ITEMS = [
     {"label": "full_face_mask_with_filters", "en": "Full Face Mask with Filter Cartridges", "ru": "Маска полнолицевая с фильтрующими патронами"},
     {"label": "gloves", "en": "Gloves", "ru": "Перчатки"},
     {"label": "workwear", "en": "Workwear", "ru": "Спецодежда"},
-    {"label": "mask", "en": "Mask", "ru": "Маска"}
+    {"label": "mask", "en": "Mask", "ru": "Маска"},
+    {"label": "car", "en": "Car", "ru": "Машина"}
 ]
 
 
